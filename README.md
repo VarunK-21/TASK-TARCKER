@@ -38,3 +38,11 @@ PRs and suggestions are welcome! Feel free to open an issue or submit a pull req
 
 ## 📄 License
 This project is open-sourced under the [MIT License](LICENSE).
+
+## WEB-APPLICATION PREVIEW
+<img width="2536" height="1415" alt="Screenshot 2025-11-12 170039" src="https://github.com/user-attachments/assets/534b275d-7639-4d7f-9d81-5d0e97e5f683" />
+<img width="2119" height="1377" alt="Screenshot 2025-11-12 170053" src="https://github.com/user-attachments/assets/a887d15d-cc30-4469-9484-2fbdad9b256f" />
+<img width="1754" height="1001" alt="image" src="https://github.com/user-attachments/assets/85a8abd8-3354-4442-bc0c-c6253151a59f" />
+
+
+
